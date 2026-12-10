@@ -1,0 +1,144 @@
+A importação fica só neste navegador. Não atualiza o site nem o banco dos colegas.|Imports stay in this browser. They do not update the site or anyone else's bank.|La importación queda solo en este navegador. No actualiza el sitio ni el banco de tus compañeros.
+Acertos|Correct answers|Aciertos
+Adicionar perguntas ao meu treino|Add questions to my practice|Añadir preguntas a mi práctica
+Ainda há {n} perguntas incompletas. Entregar mesmo assim?|There are {n} incomplete questions. Submit anyway?|Quedan {n} preguntas incompletas. ¿Entregar de todos modos?
+Anterior|Previous|Anterior
+Aprendiz|Learner|Aprendiz
+Arquivo de outra certificação ou versão. Use o modelo desta trilha.|Wrong certification or format version. Use this track's template.|Certificación o versión incorrecta. Usa el modelo de esta ruta.
+Arquivo maior que 3 MB.|File exceeds 3 MB.|El archivo supera los 3 MB.
+Arquivos antigos sem espanhol continuam aceitos; no modo ES, essas perguntas aparecem em inglês.|Older files without Spanish are still accepted; those questions appear in English in ES mode.|Se aceptan archivos antiguos sin español; en modo ES, esas preguntas aparecen en inglés.
+As marcadas têm um traço dourado. O tempo por pergunta soma todas as visitas, inclusive a revisão da explicação.|Flagged questions have a gold underline. Question time adds up all visits, including explanation review.|Las marcadas tienen una línea dorada. El tiempo suma todas las visitas, incluida la revisión de la explicación.
+Assunto|Topic|Tema
+Baixar meus resultados|Download my results|Descargar mis resultados
+Baixar modelo para editar|Download editable template|Descargar modelo editable
+Baixar perguntas JSON|Download questions JSON|Descargar preguntas JSON
+Baixar resultado deste simulado|Download this practice result|Descargar resultado de este simulacro
+Baixar schema JSON|Download JSON schema|Descargar esquema JSON
+Baixar simulado HTML|Download practice HTML|Descargar simulacro HTML
+Baixar, criar e compartilhar|Download, create and share|Descargar, crear y compartir
+Baixe o HTML atualizado para compartilhar o simulado pronto, ou o JSON para que os colegas importem as perguntas.|Download the updated HTML to share a ready-to-use practice app, or the JSON so colleagues can import the questions.|Descarga el HTML actualizado para compartir el simulacro listo, o el JSON para que tus compañeros importen las preguntas.
+Baixe o banco completo em JSON: perguntas, alternativas, gabaritos, explicações e traduções. Use para revisar o conteúdo ou levar a outro aplicativo.|Download the full JSON bank: questions, choices, answer keys, explanations and translations. Review it or use it in another app.|Descarga el banco completo en JSON: preguntas, opciones, respuestas, explicaciones y traducciones. Revísalo o úsalo en otra aplicación.
+Baixe o modelo da certificação em que você está estudando.|Download the template for your current certification.|Descarga el modelo de la certificación que estás estudiando.
+Baixe um HTML com o simulado e todas as perguntas desta trilha, incluindo as que você importou. Abra com dois cliques no navegador.|Download one HTML with the app and all questions in this track, including imported ones. Open it directly in your browser.|Descarga un HTML con el simulacro y todas las preguntas de esta ruta, incluidas las importadas. Ábrelo directamente en tu navegador.
+Banco insuficiente neste domínio.|Not enough questions in this domain.|No hay suficientes preguntas en este dominio.
+Bronze|Bronze|Bronce
+Comece pelo modelo preenchido, com uma pergunta de resposta única e outra de resposta múltipla. Troque os textos, use IDs novos e mantenha a certificação.|Start with the filled-in template: one single-answer and one multiple-answer example. Replace the text, use new IDs and keep the certification.|Empieza por el modelo rellenado: un ejemplo de respuesta única y otro de respuesta múltiple. Cambia los textos, usa IDs nuevos y conserva la certificación.
+Começar um desafio|Start a challenge|Empezar un desafío
+Como editar e compartilhar com os colegas|How to edit and share with colleagues|Cómo editar y compartir con compañeros
+Conferir resposta|Check answer|Comprobar respuesta
+Consultar guia da certificação|Open certification guide|Consultar guía de la certificación
+Conteúdo da certificação|Certification blueprint|Contenido de la certificación
+Continuar simulado em andamento|Resume current practice|Continuar simulacro en curso
+Copiar todas as perguntas|Copy all questions|Copiar todas las preguntas
+Correto|Correct|Correcto
+Criar novas perguntas|Create new questions|Crear nuevas preguntas
+Desempenho por domínio|Performance by domain|Rendimiento por dominio
+Documentação para aprofundar|Documentation for further study|Documentación para profundizar
+Duração total|Total duration|Duración total
+Edite os textos em PT, EN e ES. Cada pergunta tem quatro alternativas; correct contém os IDs das respostas corretas.|Edit the PT, EN and ES text. Each question has four choices; correct contains the IDs of the correct answers.|Edita los textos en PT, EN y ES. Cada pregunta tiene cuatro opciones; correct contiene los IDs de las respuestas correctas.
+Entregar o simulado agora?|Submit practice now?|¿Entregar el simulacro ahora?
+Entregar simulado|Submit practice|Entregar simulacro
+Escolha o arquivo conforme o que você quer fazer. Nenhuma instalação ou conta de API é necessária.|Choose a file for what you want to do. No installation or API account is needed.|Elige un archivo según lo que quieras hacer. No necesitas instalación ni cuenta de API.
+Esta pergunta importada ainda não tem tradução em espanhol.|This imported question does not have a Spanish translation yet.|Esta pregunta importada todavía no tiene traducción al español.
+Este simulado começou antes da atualização. Os tempos por pergunta foram medidos a partir dela.|This practice started before the update. Per-question timing begins with the update.|Este simulacro empezó antes de la actualización. Los tiempos por pregunta se miden a partir de ella.
+Estudar sem internet|Study offline|Estudiar sin conexión
+Estudo · cronômetro livre e correção imediata|Study · count-up timer and instant feedback|Estudio · cronómetro libre y corrección inmediata
+Exame · tempo limitado e correção final|Exam · time limit and final feedback|Examen · tiempo limitado y corrección final
+Experiência|Experience|Experiencia
+Formato inválido. Confira idiomas, domínio, quatro alternativas e IDs do gabarito.|Invalid format. Check languages, domain, four choices and answer-key IDs.|Formato inválido. Revisa idiomas, dominio, cuatro opciones e IDs de las respuestas.
+Gabarito|Answer key|Respuesta correcta
+Gerar simulado|Generate practice|Generar simulacro
+Histórico de treino|Practice history|Historial de práctica
+Há IDs repetidos no arquivo. Corrija antes de importar.|The file contains duplicate IDs. Fix them before importing.|El archivo contiene IDs repetidos. Corrígelos antes de importar.
+Importar perguntas JSON|Import questions JSON|Importar preguntas JSON
+Importe o JSON aqui e confira o resultado da importação.|Import the JSON here and check the import result.|Importa el JSON aquí y comprueba el resultado.
+Início|Home|Inicio
+JSON inválido. Confira vírgulas, aspas e chaves do arquivo.|Invalid JSON. Check commas, quotes and braces.|JSON inválido. Revisa comas, comillas y llaves.
+Limites: 3 MB e 2.000 perguntas por importação. Não inclua dados pessoais ou internos.|Limits: 3 MB and 2,000 questions per import. Do not include personal or internal data.|Límites: 3 MB y 2.000 preguntas por importación. No incluyas datos personales o internos.
+Marcada|Flagged|Marcada
+Marcar|Flag|Marcar
+Mestre|Master|Maestro
+Modo|Mode|Modo
+Média por pergunta visitada|Average per visited question|Promedio por pregunta visitada
+Navegação|Navigation|Navegación
+Nenhum erro nesta rodada.|No mistakes in this round.|Sin errores en esta ronda.
+Nenhuma questão neste filtro. Conclua um treino para revisar erros.|No questions match this filter. Complete a practice to review mistakes.|No hay preguntas en este filtro. Completa una práctica para revisar errores.
+Nesta pergunta|This question|Esta pregunta
+No estudo, o tempo pausa fora do simulado ou com a aba oculta. No exame, o prazo continua correndo.|Study time pauses outside practice or when the tab is hidden. The exam deadline keeps running.|El tiempo de estudio se pausa fuera del simulacro o con la pestaña oculta. El plazo del examen sigue corriendo.
+Novo desafio|New challenge|Nuevo desafío
+Não medido|Not measured|No medido
+Nível|Level|Nivel
+O arquivo de resultados inclui acertos, duração total e tempo por pergunta. Não altera o banco de questões.|The results file includes correct answers, total duration and time per question. It does not change the question bank.|El archivo de resultados incluye aciertos, duración total y tiempo por pregunta. No modifica el banco.
+O navegador não permitiu salvar. Exporte os resultados antes de fechar.|This browser could not save progress. Export your results before closing.|El navegador no permitió guardar. Exporta tus resultados antes de cerrar.
+O percentual e o XP são métricas de treino. Não equivalem à pontuação oficial da certificação.|Accuracy and XP are practice metrics. They do not convert to the certification's official score.|El porcentaje y los XP son métricas de práctica. No equivalen a la puntuación oficial.
+O schema descreve os campos e tipos do JSON. É uma referência para validação; não é o banco de perguntas.|The schema describes JSON fields and types. It is a validation reference, not the question bank.|El esquema describe los campos y tipos del JSON. Es una referencia para validar, no el banco de preguntas.
+O tempo por pergunta considera sua permanência com a aba visível e soma as revisitas. O total do exame inclui o tempo fora da tela.|Question time counts visible-tab activity and repeat visits. Total exam time includes time away.|El tiempo por pregunta cuenta la permanencia con la pestaña visible y suma las revisitas. El total del examen incluye el tiempo fuera de la pantalla.
+Ouro|Gold|Oro
+Para quem desenvolve|For developers|Para desarrolladores
+Pergunta|Question|Pregunta
+Perguntas com tempo medido|Questions with measured time|Preguntas con tiempo medido
+Perguntas disponíveis|Available questions|Preguntas disponibles
+Prata|Silver|Plata
+Quantidade|Question count|Cantidad
+Resposta incorreta|Incorrect answer|Respuesta incorrecta
+Resultado do treino|Practice result|Resultado de la práctica
+Revisar meus erros|Review my mistakes|Revisar mis errores
+Revisão das perguntas|Question review|Revisión de preguntas
+Selecione o JSON que você editou ou recebeu de um colega. Novos IDs serão adicionados; IDs existentes serão ignorados. Perguntas de outra certificação não são aceitas.|Choose the JSON you edited or received from a colleague. New IDs are added; existing IDs are skipped. Other certifications are rejected.|Selecciona el JSON editado o recibido de un compañero. Se añaden IDs nuevos y se omiten los existentes. No se aceptan otras certificaciones.
+Selecione uma alternativa|Select one answer|Selecciona una opción
+Selecione {n} alternativas|Select {n} answers|Selecciona {n} opciones
+Seu histórico e suas respostas não vão no arquivo.|Your history and answers are not included.|No se incluyen tu historial ni tus respuestas.
+Seu primeiro treino começa aqui.|Your first practice starts here.|Tu primera práctica empieza aquí.
+Seu tempo|Your time|Tu tiempo
+Simulados concluídos|Completed practice sessions|Simulacros completados
+Somente erros|Mistakes only|Solo errores
+Sua escolha|Your choice|Tu elección
+Substituir o simulado em andamento?|Replace the current practice session?|¿Sustituir el simulacro en curso?
+Taxa de acerto|Accuracy|Porcentaje de aciertos
+Tempo restante|Time remaining|Tiempo restante
+Tempo de estudo|Study time|Tiempo de estudio
+Tempo decorrido|Elapsed time|Tiempo transcurrido
+Modo estudo|Study mode|Modo estudio
+Modo exame|Exam mode|Modo examen
+Exame|Exam|Examen
+Estudo|Study|Estudio
+Finalizar|Finish|Finalizar
+Próxima|Next|Siguiente
+Todas|All|Todas
+Todos · distribuição por domínio|All · domain distribution|Todos · distribución por dominio
+Use um ID novo para cada pergunta. Para corrigir uma pergunta existente por importação, crie um novo ID.|Use a new ID for each question. To import a correction to an existing question, give it a new ID.|Usa un ID nuevo para cada pregunta. Para importar una corrección, asigna un ID nuevo a la pregunta.
+Ver tempo de todas as perguntas|Show time for every question|Ver tiempo de todas las preguntas
+de|of|de
+perguntas|questions|preguntas
+respondidas|answered|respondidas
+treino rápido|quick practice|práctica rápida
+{n} perguntas adicionadas; {k} IDs existentes ignorados.|{n} questions added; {k} existing IDs skipped.|{n} preguntas añadidas; {k} IDs existentes omitidos.
+Projeto pessoal de estudos.|Personal study project.|Proyecto personal de estudio.
+Todas as trilhas|All tracks|Todas las rutas
+Trocar certificação|Switch certification|Cambiar certificación
+Tema|Theme|Tema
+Idioma|Language|Idioma
+Seu espaço de estudo|Your study space|Tu espacio de estudio
+Pratique, entenda, evolua|Practice, understand, grow|Practica, comprende, avanza
+Duas trilhas. Seu próximo passo.|Two tracks. Your next step.|Dos rutas. Tu próximo paso.
+Escolha sua certificação. Perguntas, simulados e histórico separados para você estudar com foco.|Choose your certification. Separate questions, practice and history help you stay focused.|Elige tu certificación. Preguntas, simulacros e historial separados para estudiar con enfoque.
+Perguntas em três idiomas|Questions in three languages|Preguntas en tres idiomas
+Português, inglês e espanhol|Portuguese, English and Spanish|Portugués, inglés y español
+Cronômetros por pergunta|Per-question timers|Cronómetros por pregunta
+HTML e JSON exportáveis|Exportable HTML and JSON|HTML y JSON exportables
+Construa com Claude.|Build with Claude.|Construye con Claude.
+Projete soluções.|Design solutions.|Diseña soluciones.
+API, agentes, integrações, avaliação, otimização, segurança e MCP.|API, agents, integrations, evaluation, optimization, security and MCP.|API, agentes, integraciones, evaluación, optimización, seguridad y MCP.
+Arquitetura de agentes, ferramentas, workflows, saídas estruturadas e confiabilidade.|Agent architecture, tools, workflows, structured outputs and reliability.|Arquitectura de agentes, herramientas, flujos, salidas estructuradas y fiabilidad.
+8 domínios|8 domains|8 dominios
+5 domínios|5 domains|5 dominios
+Estudar Developer|Study Developer|Estudiar Developer
+Estudar Architect|Study Architect|Estudiar Architect
+Baixar tudo para estudar offline|Download everything for offline study|Descargar todo para estudiar sin conexión
+Modelo JSON|JSON template|Modelo JSON
+Perguntas JSON|Questions JSON|Preguntas JSON
+HTML offline|Offline HTML|HTML sin conexión
+Como usar os arquivos|How to use the files|Cómo usar los archivos
+Baixe o pacote completo para navegar entre as duas trilhas sem conexão. O HTML individual contém só a trilha escolhida.|Download the complete package to switch between both tracks offline. Individual HTML contains only the selected track.|Descarga el paquete completo para navegar entre ambas rutas sin conexión. El HTML individual contiene solo la ruta elegida.
+Baixe o modelo, edite suas perguntas e importe na certificação certa. Depois compartilhe o HTML atualizado ou o JSON com seus colegas.|Download a template, edit your questions and import into the right certification. Then share the updated HTML or JSON with colleagues.|Descarga un modelo, edita tus preguntas e importa en la certificación correcta. Después comparte el HTML actualizado o el JSON con tus compañeros.
+O progresso fica neste navegador e é separado por certificação.|Progress stays in this browser and is separate for each certification.|El progreso queda en este navegador y se separa por certificación.
