@@ -1,0 +1,16 @@
+{
+  "project": "claude-study-lab",
+  "url": "https://claude-study-lab.pages.dev",
+  "repository": "pedrobertani/claude-study-lab",
+  "production_branch": "main",
+  "build_command": "python3 build.py && node verify.cjs",
+  "output_directory": "dist",
+  "build_image_major_version": 3,
+  "preview_deployments": "none",
+  "build_environment": {
+    "PYTHON_VERSION": "3.12",
+    "NODE_VERSION": "22",
+    "SKIP_DEPENDENCY_INSTALL": "true"
+  },
+  "note": "Reference only. Effective settings are stored in the dedicated Cloudflare Pages project. No custom domains or CRM bindings."
+}

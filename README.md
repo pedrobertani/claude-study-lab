@@ -2,12 +2,13 @@
 
 Projeto pessoal de estudos para **Claude Certified Developer — Foundations (CCDV-F)** e **Claude Certified Architect — Foundations (CCAR-F)**.
 
-**Site:** https://claude-study-lab-pedro.pbertani287048.chatgpt.site/
+**Site:** https://claude-study-lab.pages.dev/
 
 ## O que tem
 
 - Duas trilhas separadas, com **150 perguntas cada** — 300 no total.
 - Interface, perguntas, alternativas e explicações em **PT — Português**, **EN — English** e **ES — Español**.
+- No modo PT, perguntas, alternativas e explicações aparecem em português + inglês; no ES, espanhol + inglês; no EN, somente inglês.
 - Idioma mantido ao navegar entre páginas. O idioma não altera respostas, progresso ou gabarito.
 - Estudo com feedback imediato, sem limite de tempo, e exame com correção final.
 - Tempo total, tempo acumulado em cada pergunta, média e relatório final.
@@ -114,13 +115,20 @@ Edite os bancos em `questions/`; alterações diretamente em `dist/` serão subs
 
 ## Publicar
 
-Execute `python3 build.py` e publique a pasta `dist/` em uma hospedagem estática. Por exemplo, no Cloudflare Pages:
+A hospedagem principal é um projeto **Cloudflare Pages separado**, chamado `claude-study-lab`, conectado a `pedrobertani/claude-study-lab`. Não usa domínio, configurações ou recursos do SUN7CRM.
 
-- Comando de build: `python3 build.py`.
-- Diretório de saída: `dist`.
-- Ambiente com Python 3.12 ou superior.
+- Produção: branch `main`.
+- Build e verificação: `python3 build.py && node verify.cjs`.
+- Saída: pasta `dist`.
+- Imagem de build: versão 3, Python 3.12 e Node.js 22.
+- Preview automático de outras branches: desativado.
+- Instalação de dependências: dispensada; o projeto não precisa de pacotes npm ou Python.
 
-O site funciona sem backend. Atualizar este repositório não atualiza automaticamente o site publicado no ChatGPT Sites; os destinos têm seus próprios fluxos de publicação. Para uma publicação automática por Git, conecte o repositório à hospedagem escolhida.
+Ao atualizar a `main`, a Cloudflare busca o novo commit, gera o site, executa as verificações e publica se tudo passar. Se os testes ou o build falharem, a versão anterior permanece publicada. O estado do deploy fica no painel do projeto na Cloudflare. A referência declarativa dos ajustes está em `deploy/cloudflare-pages.json`; as configurações efetivas são mantidas no projeto da Cloudflare.
+
+Para outra hospedagem estática, execute `python3 build.py` e publique `dist/`.
+
+A cópia anterior no ChatGPT Sites continua disponível, mas os commits no GitHub publicam automaticamente **somente na Cloudflare Pages**.
 
 ## Conteúdo e guias
 
